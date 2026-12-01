@@ -1,6 +1,6 @@
 // Study Hub service worker: lets the app open and work without internet.
-// Change CACHE (for example to study-hub-v4) whenever you upload new files.
-const CACHE = 'study-hub-v3';
+// Change CACHE (for example to study-hub-v5) whenever you upload new files.
+const CACHE = 'study-hub-v4';
 const SHELL = [
   './',
   './index.html',

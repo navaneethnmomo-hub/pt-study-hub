@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Polytechnic Study Hub</title><script>(function(){try{var p=localStorage.getItem("studyTheme")||"system";var d=p==="dark"||(p==="system"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";var pl=localStorage.getItem("studyLayout")||"auto";var pc=window.matchMedia&&matchMedia("(pointer: coarse)").matches;var pw=innerWidth;document.documentElement.dataset.device=(pl==="phone"||pl==="tablet"||pl==="laptop")?pl:(pw<720?"phone":(pw<1100||pc?"tablet":"laptop"));document.documentElement.dataset.split=(innerWidth>=1000)?"yes":"no";if(localStorage.getItem("studyText")==="large")document.documentElement.dataset.text="large";if(localStorage.getItem("studyMotion")==="reduced")document.documentElement.dataset.motion="reduced";}catch(e){}})();</script>
+<title>Polytechnic Study Hub</title><script>(function(){try{var p=localStorage.getItem("studyTheme2")||"light";var d=p==="dark"||(p==="system"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";var pl=localStorage.getItem("studyLayout")||"auto";var pc=window.matchMedia&&matchMedia("(pointer: coarse)").matches;var pw=innerWidth;document.documentElement.dataset.device=(pl==="phone"||pl==="tablet"||pl==="laptop")?pl:(pw<720?"phone":(pw<1100||pc?"tablet":"laptop"));document.documentElement.dataset.split=(innerWidth>=1000)?"yes":"no";if(localStorage.getItem("studyText")==="large")document.documentElement.dataset.text="large";if(localStorage.getItem("studyMotion")==="reduced")document.documentElement.dataset.motion="reduced";}catch(e){}})();</script>
 <meta name="description" content="Notes, question papers, practice tests and an AI study assistant for polytechnic students.">
 <meta name="theme-color" content="#1f4d36">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -325,9 +325,9 @@ html[data-text=large] .ag-txt{font-size:17px}
 
 /* ----- Dark theme (html[data-theme=dark]); the light theme is unchanged ----- */
 .seg3{grid-template-columns:repeat(3,1fr)}
-html[data-theme=dark]{color-scheme:dark;background:#10231a;--g1:#cfeeda;--g2:#8fd0a8;--g3:#5fae82;--ink:#e7f2ea;--ink2:#a9c4b5;--line:rgba(170,220,190,.18);--glass:rgba(24,44,35,.86);--shadow:0 14px 34px -18px rgba(0,0,0,.6);--surface:#1b2f26;--surface-2:#223a2f;--field:#15271f;--ok:#7fd3a0;--bad:#ff8a80}
-html[data-theme=dark] #scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,20,14,.55),rgba(7,20,14,.74))}
-html[data-theme=dark] .top{background:rgba(12,36,26,.94)}
+html[data-theme=dark]{color-scheme:dark;background:#21382e;--g1:#e2f5e8;--g2:#8fd0a8;--g3:#5fae82;--ink:#f0f8f2;--ink2:#c6dccf;--line:rgba(190,230,205,.24);--glass:rgba(45,74,61,.84);--shadow:0 14px 34px -18px rgba(0,0,0,.5);--surface:#2a4337;--surface-2:#34534a;--field:#274136;--ok:#8fe0b0;--bad:#ffa39c}
+html[data-theme=dark] #scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(30,60,46,.30),rgba(30,60,46,.48))}
+html[data-theme=dark] .top{background:rgba(36,66,54,.94)}
 html[data-theme=dark] .row,html[data-theme=dark] .frow,html[data-theme=dark] .subj,html[data-theme=dark] .card,html[data-theme=dark] .result,html[data-theme=dark] .stats div,html[data-theme=dark] .hrow,html[data-theme=dark] .facts,html[data-theme=dark] .mod,html[data-theme=dark] details,html[data-theme=dark] .dash-stats div,html[data-theme=dark] .timer,html[data-theme=dark] .hero,html[data-theme=dark] .mock,html[data-theme=dark] .pack-import,html[data-theme=dark] .resume{background:var(--glass);border-color:rgba(170,220,190,.14);color:var(--ink)}
 html[data-theme=dark] .row:hover,html[data-theme=dark] .frow:hover,html[data-theme=dark] .subj:hover{background:rgba(34,58,47,.94)}
 html[data-theme=dark] .btn.ghost,html[data-theme=dark] .btn.danger{background:var(--surface-2);color:var(--g2);box-shadow:inset 0 0 0 1px var(--line)}
@@ -364,9 +364,9 @@ html[data-theme=dark] .k-photo{background:#4a3a14;color:#ffd98a}
 html[data-theme=dark] .k-video{background:#14413f;color:#8ee3dc}
 html[data-theme=dark] .k-audio{background:#2c2250;color:#d0c0ff}
 html[data-theme=dark] .k-other{background:#2a3440;color:#c9d6e4}
-html[data-theme=dark] .dock{background:rgba(16,35,26,.94);border-color:var(--line)}
-html[data-theme=dark] .sheet,html[data-theme=dark] .assist{background:rgba(20,38,30,.97);color:var(--ink)}
-html[data-theme=dark] .assist-f{background:rgba(20,38,30,.7)}
+html[data-theme=dark] .dock{background:rgba(36,66,54,.94);border-color:var(--line)}
+html[data-theme=dark] .sheet,html[data-theme=dark] .assist{background:rgba(38,64,53,.97);color:var(--ink)}
+html[data-theme=dark] .assist-f{background:rgba(38,64,53,.7)}
 html[data-theme=dark] #intro{background:radial-gradient(circle at 50% 38%,#24453a 0%,#10231a 62%,#0a1812 100%)}
 html[data-theme=dark] #intro .intro-t{color:#cfeeda}
 html[data-theme=dark] #intro .intro-skip{color:#8fb3a0}
@@ -435,8 +435,8 @@ html[data-theme=dark] #scene::before{display:none}
 
 /* ----- Two sections: learning pages and the question bank ----- */
 #seg{display:none}
-html[data-split=no] #seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 16px 0;padding:5px;border-radius:16px;background:rgba(255,255,255,.7);border:1px solid var(--line);box-shadow:0 8px 20px -18px rgba(23,49,39,.5)}
-#seg button{min-height:42px;border:0;border-radius:12px;background:transparent;color:var(--ink2);font-weight:700;transition:background .2s,color .2s}
+html[data-split=no] #seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 16px 0;padding:5px;border-radius:16px;background:rgba(255,255,255,.92);border:1px solid var(--line);box-shadow:0 8px 20px -18px rgba(23,49,39,.5)}
+#seg button{min-height:46px;font-size:16px;border:0;border-radius:12px;background:transparent;color:var(--ink2);font-weight:700;transition:background .2s,color .2s}
 #seg button[aria-pressed=true]{background:#fff;color:var(--g1);box-shadow:0 6px 16px -10px rgba(23,49,39,.5)}
 #shell{display:block}
 #bank{display:none}
@@ -473,6 +473,12 @@ html[data-theme=dark] .bk-chip,html[data-theme=dark] .bk-ch,html[data-theme=dark
 html[data-theme=dark] .bk-ch b{color:var(--g1)}
 html[data-theme=dark] .bk-chip[aria-pressed=true]{background:var(--g2);color:#0f1f18;border-color:var(--g2)}
 html[data-theme=dark] #seg button[aria-pressed=true]{background:var(--surface-2);color:var(--g2)}
+
+/* ----- 2026.11: readable switch and lighter dark theme ----- */
+html[data-theme=dark] #seg{background:rgba(45,74,61,.94);border-color:var(--line);box-shadow:none}
+html[data-theme=dark] #seg button{color:#d6eadc}
+html[data-theme=dark] #seg button[aria-pressed=true]{background:var(--g2);color:#10231a;box-shadow:none}
+#seg button{font-size:16px}
 </style>
 </head>
 <body>
@@ -1539,7 +1545,7 @@ function settingsHtml() {
     '<div class="field"><span>Background picture</span><div class="btns"><button class="btn ghost sm" data-x="bg-choose">Choose a photo</button><button class="btn ghost sm" data-x="bg-app">Use the app photo</button><button class="btn ghost sm" data-x="bg-reset">Use the drawn scene</button></div></div>' + '<div class="field switch-row"><span>Reduce motion</span><button class="sw-btn" data-x="motion" aria-pressed="false" aria-label="Reduce motion"></button></div>' +
     '<div class="stack" style="margin-top:18px"><button class="btn ghost block" data-x="clear-recent">Clear recent files list</button>' +
     '<button class="btn danger block" data-x="delete-all">Delete all saved files</button></div>' +
-    '<p class="muted" style="margin-top:16px">Polytechnic Study Hub, version 2026.10. Your files and scores stay in this browser on this device.</p><p class="muted" style="margin-top:10px"><a href="privacy.html" style="color:var(--g2);font-weight:650">Privacy policy</a></p></section></div>';
+    '<p class="muted" style="margin-top:16px">Polytechnic Study Hub, version 2026.11. Your files and scores stay in this browser on this device.</p><p class="muted" style="margin-top:10px"><a href="privacy.html" style="color:var(--g2);font-weight:650">Privacy policy</a></p></section></div>';
 }
 function buildSettings() {
   document.body.insertAdjacentHTML('beforeend', settingsHtml());
@@ -1640,16 +1646,16 @@ document.addEventListener('keydown', e => {
 });
 
 /* ----- Dark mode: Phone setting, Light or Dark ----- */
-function themeChoice() { return localStorage.getItem('studyTheme') || 'system'; }
+function themeChoice() { return localStorage.getItem('studyTheme2') || 'light'; }
 function applyTheme() {
   const pref = themeChoice();
   const dark = pref === 'dark' || (pref === 'system' && !!window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   const m = document.querySelector('meta[name="theme-color"]');
-  if (m) m.setAttribute('content', dark ? '#10231a' : '#1f4d36');
+  if (m) m.setAttribute('content', dark ? '#21382e' : '#1f4d36');
   syncThemeBtn();
 }
-function setTheme(v) { localStorage.setItem('studyTheme', v); applyTheme(); syncSettings(); }
+function setTheme(v) { localStorage.setItem('studyTheme2', v); applyTheme(); syncSettings(); }
 const schemeQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 if (schemeQuery) { if (schemeQuery.addEventListener) schemeQuery.addEventListener('change', applyTheme); else if (schemeQuery.addListener) schemeQuery.addListener(applyTheme); }
 applyPrefs();

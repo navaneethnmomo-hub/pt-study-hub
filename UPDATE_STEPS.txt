@@ -1,16 +1,13 @@
-POLYTECHNIC STUDY HUB 2026.10: UPDATE STEPS
+POLYTECHNIC STUDY HUB 2026.11: UPDATE STEPS
 
 WHAT IS NEW
-- Two sections. On a laptop or a large tablet, your subjects are on the left and the Question bank is on the right, so you can study and practise side by side.
-- On a phone or a small tablet, tap Learn or Questions at the top to switch between them.
-- Question bank: pick a subject, then a chapter.
-  Practise: answer one question at a time for as long as you like. Each answer shows its explanation. The counts show how many you have answered, how many were correct, and your streak.
-  Chapter test: a test of 10 questions from that chapter, scored at the end.
-  Infinite practice: questions from all chapters of the subject, one at a time.
-  At the bottom of the bank: Full mock test, Review all questions, and Chapter list and progress.
-- Each subject page has two headings: Class notes (notes, classes and lab manuals) and Questions.
-- Less crowding: more space around the screen and cleaner chapter cards.
-- Settings shows the version: 2026.10.
+- The app opens in light mode, even when your phone is set to dark, so the screen is bright by default.
+- Dark mode is still there. Tap the moon button at the bottom of the screen, or choose Dark in Settings under Appearance. Phone follows your phone's own dark setting.
+- If you chose dark mode before, the app opens in light mode once after this update. Choose Dark again if you want it.
+- Dark mode is now a softer green-grey, not nearly black.
+- The Learn and Questions switch is larger and clearer. The tab you are on is highlighted in both light and dark mode.
+- Settings shows the version: 2026.11.
+- Your saved files and scores stay as they are.
 
 UPDATE YOUR GITHUB REPOSITORY
 1. Open your repository on GitHub.
@@ -22,7 +19,7 @@ UPDATE YOUR GITHUB REPOSITORY
 IF YOU DO NOT SEE THE CHANGE
 - Wait 5 to 10 minutes and reload. GitHub Pages can take a little time to update.
 - Check the file name. It must be index.html, not "index (1).html".
-- Open Settings and look at the version at the bottom. It should say 2026.10.
+- Open Settings and look at the version at the bottom. It should say 2026.11.
 
 IMPORT THE 2026 REVISION PACK (inside the app)
 1. Download Kerala_2026_Revision_Pack.zip to your phone or laptop.
