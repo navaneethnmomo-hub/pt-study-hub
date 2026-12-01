@@ -12,7 +12,7 @@ WHAT IS NEW
 UPDATE YOUR GITHUB REPOSITORY
 1. Open your repository on GitHub.
 2. Tap Add file, then Upload files.
-3. Drag index.html and sw.js from this folder into the upload area. If GitHub asks, choose to replace the old files.
+3. Drag index.html, sw.js and privacy.html from this folder into the upload area. If GitHub asks, choose to replace the old files.
 4. Tap Commit changes. Wait two or three minutes.
 5. Open the app address, reload the page, then close the app completely and open it again.
 
