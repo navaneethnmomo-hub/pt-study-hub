@@ -1,13 +1,15 @@
-POLYTECHNIC STUDY HUB 2026.11: UPDATE STEPS
+POLYTECHNIC STUDY HUB 2026.13: UPDATE STEPS
 
 WHAT IS NEW
-- The app opens in light mode, even when your phone is set to dark, so the screen is bright by default.
-- Dark mode is still there. Tap the moon button at the bottom of the screen, or choose Dark in Settings under Appearance. Phone follows your phone's own dark setting.
-- If you chose dark mode before, the app opens in light mode once after this update. Choose Dark again if you want it.
-- Dark mode is now a softer green-grey, not nearly black.
-- The Learn and Questions switch is larger and clearer. The tab you are on is highlighted in both light and dark mode.
-- Settings shows the version: 2026.11.
+- Python practice has 160 questions in four modules, 40 in each module.
+- Module I (Problem Solving and Python Basics) and Module II (Control Structures and Loops) are new, with notes.
+- Each module has 15 new questions modelled on the 1131 model question paper. Most are at paper level, some are harder, and some are easier.
+- Safer files. Web pages and scripts are saved to the device instead of opening in a new tab. Pictures, PDFs, plain text, sound and video still open in a new tab.
+- Forget key. A button beside the Key button in the assistant panel removes your saved assistant key. It appears only when a key is saved.
+- Safer revision packs. Only PDF, Word, PowerPoint, text and Markdown files are kept, and each file must be under 50 MB.
+- A security policy. The app can connect only to this site and to the Anthropic address for the assistant.
 - Your saved files and scores stay as they are.
+- Settings shows the version: 2026.13.
 
 UPDATE YOUR GITHUB REPOSITORY
 1. Open your repository on GitHub.
@@ -19,7 +21,11 @@ UPDATE YOUR GITHUB REPOSITORY
 IF YOU DO NOT SEE THE CHANGE
 - Wait 5 to 10 minutes and reload. GitHub Pages can take a little time to update.
 - Check the file name. It must be index.html, not "index (1).html".
-- Open Settings and look at the version at the bottom. It should say 2026.11.
+- Open Settings and look at the version at the bottom. It should say 2026.13.
+
+YOUR ASSISTANT KEY
+- If your Anthropic account offers a spending limit, set one on your key in the Anthropic console.
+- Tap Forget key when you share a phone or stop using the assistant.
 
 IMPORT THE 2026 REVISION PACK (inside the app)
 1. Download Kerala_2026_Revision_Pack.zip to your phone or laptop.
@@ -31,4 +37,4 @@ BACKGROUND
 Settings lets you choose a different background photo, use the app photo, or use the drawn scene.
 
 IMPORTANT
-Do not upload copyrighted textbooks to the repository. A public GitHub Pages site lets anyone download its files.
+Do not upload copyrighted textbooks or question papers to the repository. A public GitHub Pages site lets anyone download its files.
