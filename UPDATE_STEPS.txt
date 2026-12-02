@@ -1,40 +1,27 @@
-POLYTECHNIC STUDY HUB 2026.13: UPDATE STEPS
+POLYTECHNIC STUDY HUB 2026.14: UPDATE STEPS
 
 WHAT IS NEW
-- Python practice has 160 questions in four modules, 40 in each module.
-- Module I (Problem Solving and Python Basics) and Module II (Control Structures and Loops) are new, with notes.
-- Each module has 15 new questions modelled on the 1131 model question paper. Most are at paper level, some are harder, and some are easier.
-- Safer files. Web pages and scripts are saved to the device instead of opening in a new tab. Pictures, PDFs, plain text, sound and video still open in a new tab.
-- Forget key. A button beside the Key button in the assistant panel removes your saved assistant key. It appears only when a key is saved.
-- Safer revision packs. Only PDF, Word, PowerPoint, text and Markdown files are kept, and each file must be under 50 MB.
-- A security policy. The app can connect only to this site and to the Anthropic address for the assistant.
+- Python exam notes, rewritten for the 60-mark paper. Four chapters, one for each module, each worth 15 marks.
+- Each chapter has the exam map (2 marks Part A, 6 marks Part B, 7 marks Part C), the standard syntax boxes, flowcharts drawn in text, tables, worked examples with their outputs, and model answers.
+- Code boxes keep their line breaks. On a phone, long lines scroll sideways.
+- Python questions are unchanged: 160 questions in four modules.
+- Settings shows the version: 2026.14.
 - Your saved files and scores stay as they are.
-- Settings shows the version: 2026.13.
 
 UPDATE YOUR GITHUB REPOSITORY
 1. Open your repository on GitHub.
 2. Tap Add file, then Upload files.
-3. Drag index.html, sw.js and privacy.html from this folder into the upload area. If GitHub asks, choose to replace the old files.
+3. Drag index.html and sw.js from this folder into the upload area. If GitHub asks, choose to replace the old files.
 4. Tap Commit changes. Wait two or three minutes.
 5. Open the app address, reload the page, then close the app completely and open it again.
 
 IF YOU DO NOT SEE THE CHANGE
 - Wait 5 to 10 minutes and reload. GitHub Pages can take a little time to update.
 - Check the file name. It must be index.html, not "index (1).html".
-- Open Settings and look at the version at the bottom. It should say 2026.13.
+- Open Settings and look at the version at the bottom. It should say 2026.14.
 
-YOUR ASSISTANT KEY
-- If your Anthropic account offers a spending limit, set one on your key in the Anthropic console.
-- Tap Forget key when you share a phone or stop using the assistant.
-
-IMPORT THE 2026 REVISION PACK (inside the app)
-1. Download Kerala_2026_Revision_Pack.zip to your phone or laptop.
-2. Open the app and tap Import 2026 revision pack on the home screen.
-3. Choose the zip. Each file goes to its subject in every department's first semester.
-4. Importing the same zip again does not make copies.
-
-BACKGROUND
-Settings lets you choose a different background photo, use the app photo, or use the drawn scene.
+THE EXAM NOTES AS ONE FILE
+Python_Exam_Notes_60_Marks.md contains the full notes in one place, for printing or revision.
 
 IMPORTANT
 Do not upload copyrighted textbooks or question papers to the repository. A public GitHub Pages site lets anyone download its files.
