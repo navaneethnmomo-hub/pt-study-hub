@@ -484,6 +484,20 @@ html[data-theme=dark] #seg button{color:#d6eadc}
 html[data-theme=dark] #seg button[aria-pressed=true]{background:var(--g2);color:#10231a;box-shadow:none}
 #seg button{font-size:16px}
 #as-forget[hidden]{display:none !important}
+
+/* ----- 2026.15: content protection (deterrent), dark-mode button in the top bar, back to top, focus rings ----- */
+header.top #theme-btn{position:static;width:44px;height:44px;margin-left:8px;box-shadow:none;flex:0 0 44px}
+#wm{position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.14;background-repeat:repeat;background-size:280px 160px}
+#wm[hidden]{display:none}
+#shield{position:fixed;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:rgba(20,40,30,.88);color:#f5fbf1;font-size:18px;font-weight:700;line-height:1.5}
+#shield[hidden]{display:none}
+body.shield-on #shell,body.shield-on header.top,body.shield-on #bank{filter:blur(26px);transition:filter .2s}
+html[data-protect=on] #app,html[data-protect=on] #bank,html[data-protect=on] #shell{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html[data-protect=on] #app input,html[data-protect=on] #app textarea,html[data-protect=on] #bank input,html[data-protect=on] #bank textarea,html[data-protect=on] header input{-webkit-user-select:text;user-select:text}
+@media print{html,body{display:none!important}}
+:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
+#totop{position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:46px;height:46px;border:0;border-radius:50%;background:var(--surface,#fff);color:var(--g1);box-shadow:var(--shadow);font-size:22px;display:none;place-items:center;cursor:pointer}
+#totop.on{display:grid}
 </style>
 </head>
 <body>
@@ -1590,10 +1604,11 @@ function settingsHtml() {
     '<button class="btn sm ghost" data-x="settings-close">Done</button></div>' +
     '<label class="field">Your name (for the greeting)<input id="set-name" class="search" maxlength="30" placeholder="Your name" autocomplete="name"></label>' +
     '<div class="field"><span>Appearance</span><div class="seg seg3"><button data-x="theme" data-v="system" aria-pressed="true">Phone</button><button data-x="theme" data-v="light" aria-pressed="false">Light</button><button data-x="theme" data-v="dark" aria-pressed="false">Dark</button></div></div>' + '<div class="field"><span>Layout</span><div class="seg seg4"><button data-x="layout" data-v="auto" aria-pressed="true">Auto</button><button data-x="layout" data-v="phone" aria-pressed="false">Phone</button><button data-x="layout" data-v="tablet" aria-pressed="false">Tablet</button><button data-x="layout" data-v="laptop" aria-pressed="false">Laptop</button></div><small class="layout-note" id="det-layout"></small></div>' + '<div class="field"><span>Text size</span><div class="seg"><button data-x="text" data-v="normal" aria-pressed="true">Standard</button><button data-x="text" data-v="large" aria-pressed="false">Large</button></div></div>' +
+    '<div class="field"><span>Content protection</span><div class="seg"><button data-x="protect" data-v="on" aria-pressed="true">On</button><button data-x="protect" data-v="off" aria-pressed="false">Off</button></div><p class="muted" style="margin:8px 0 0">When on, the screen blurs when you leave the app, a watermark with your name shows, and copying is limited. This deters copying. It cannot stop someone photographing the screen with a camera.</p></div>' +
     '<div class="field"><span>Background picture</span><div class="btns"><button class="btn ghost sm" data-x="bg-choose">Choose a photo</button><button class="btn ghost sm" data-x="bg-app">Use the app photo</button><button class="btn ghost sm" data-x="bg-reset">Use the drawn scene</button></div></div>' + '<div class="field switch-row"><span>Reduce motion</span><button class="sw-btn" data-x="motion" aria-pressed="false" aria-label="Reduce motion"></button></div>' +
     '<div class="stack" style="margin-top:18px"><button class="btn ghost block" data-x="clear-recent">Clear recent files list</button>' +
     '<button class="btn danger block" data-x="delete-all">Delete all saved files</button></div>' +
-    '<p class="muted" style="margin-top:16px">Polytechnic Study Hub, version 2026.14. Your files and scores stay in this browser on this device.</p><p class="muted" style="margin-top:10px"><a href="privacy.html" style="color:var(--g2);font-weight:650">Privacy policy</a></p></section></div>';
+    '<p class="muted" style="margin-top:16px">Polytechnic Study Hub, version 2026.15. Your files and scores stay in this browser on this device.</p><p class="muted" style="margin-top:10px"><a href="privacy.html" style="color:var(--g2);font-weight:650">Privacy policy</a></p></section></div>';
 }
 function buildSettings() {
   document.body.insertAdjacentHTML('beforeend', settingsHtml());
@@ -1613,7 +1628,7 @@ function syncSettings() {
   if (dn) dn.textContent = 'Showing the ' + (shown === 'laptop' ? 'Laptop' : shown === 'tablet' ? 'Tablet' : 'Phone') + ' layout.';
   const n = $('#set-name'); if (n && document.activeElement !== n) n.value = localStorage.getItem('studyName') || '';
 }
-function openSettings() { if (!$('#settings')) buildSettings(); $('#settings').hidden = false; syncSettings(); }
+function openSettings() { if (!$('#settings')) buildSettings(); $('#settings').hidden = false; syncSettings(); syncProtect(); }
 function closeSettings() { const s = $('#settings'); if (s) s.hidden = true; }
 function setText(v) {
   const large = v === 'large';
@@ -1668,6 +1683,7 @@ document.addEventListener('click', e => {
   else if (x === 'settings-close') closeSettings();
   else if (x === 'text') setText(b.dataset.v);
   else if (x === 'theme') setTheme(b.dataset.v);
+  else if (x === 'protect') setProtect(b.dataset.v);
   else if (x === 'motion') toggleMotion();
   else if (x === 'clear-recent') clearRecent();
   else if (x === 'delete-all') deleteAll();
@@ -1943,6 +1959,68 @@ document.addEventListener('click', e => {
   const el = e.target.closest('[data-bk]');
   if (el && !el.disabled) bkAct(el);
 });
+
+/* ----- content protection (a deterrent, not a guarantee), dark-mode button in the top bar, back to top, '/' search ----- */
+function protectOn() { return (localStorage.getItem('studyProtect') || 'on') !== 'off'; }
+function inField(t) { return !!(t && t.closest && t.closest('input,textarea,select,[contenteditable="true"]')); }
+function wmSvg(text) {
+  const t = String(text).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+  return "<svg xmlns='http://www.w3.org/2000/svg' width='280' height='160'><text x='16' y='84' transform='rotate(-22 140 80)' font-family='Georgia,serif' font-size='15' fill='#808080'>" + t + '</text></svg>';
+}
+function drawWatermark() {
+  const wm = document.getElementById('wm'); if (!wm) return;
+  const who = (localStorage.getItem('studyName') || '').trim() || 'Polytechnic Study Hub';
+  wm.style.backgroundImage = 'url("data:image/svg+xml;utf8,' + encodeURIComponent(wmSvg(who)) + '")';
+  wm.hidden = !protectOn();
+}
+function setShield(on) {
+  const sh = document.getElementById('shield'); if (!sh) return;
+  on = protectOn() && !!on;
+  document.body.classList.toggle('shield-on', on);
+  sh.hidden = !on;
+}
+let __psTimer = 0;
+function setProtect(v) {
+  localStorage.setItem('studyProtect', v === 'off' ? 'off' : 'on');
+  document.documentElement.dataset.protect = protectOn() ? 'on' : 'off';
+  drawWatermark(); setShield(false); syncProtect();
+}
+function syncProtect() {
+  document.querySelectorAll('[data-x="protect"]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.v === 'on') === protectOn())));
+}
+(function initProtection() {
+  document.documentElement.dataset.protect = protectOn() ? 'on' : 'off';
+  const wm = document.createElement('div'); wm.id = 'wm'; wm.setAttribute('aria-hidden', 'true');
+  const sh = document.createElement('div'); sh.id = 'shield'; sh.hidden = true; sh.setAttribute('role', 'status');
+  sh.textContent = 'This screen is hidden while the app is in the background. Return to the app to continue.';
+  document.body.appendChild(wm); document.body.appendChild(sh);
+  drawWatermark(); syncProtect();
+  document.addEventListener('visibilitychange', () => setShield(document.hidden));
+  window.addEventListener('pagehide', () => setShield(true));
+  window.addEventListener('beforeprint', () => setShield(true));
+  window.addEventListener('afterprint', () => setShield(document.hidden));
+  window.addEventListener('keyup', e => {
+    if (e.key !== 'PrintScreen' || !protectOn()) return;
+    setShield(true); clearTimeout(__psTimer);
+    __psTimer = setTimeout(() => setShield(document.hidden), 2500);
+    try { navigator.clipboard.writeText(' ').catch(() => {}); } catch (err) {}
+  });
+  ['copy', 'cut', 'contextmenu', 'dragstart'].forEach(ev => document.addEventListener(ev, e => { if (protectOn() && !inField(e.target)) e.preventDefault(); }));
+  document.addEventListener('keydown', e => {
+    if (inField(e.target)) return;
+    if ((e.ctrlKey || e.metaKey) && ['s', 'p', 'u'].includes(String(e.key).toLowerCase()) && protectOn()) { e.preventDefault(); return; }
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey) {
+      const q = document.querySelector('#hq, #fq, #rq');
+      if (q && q.offsetParent !== null) { e.preventDefault(); q.focus(); }
+    }
+  });
+  const th = document.getElementById('theme-btn'), acts = document.querySelector('header.top .top-acts'), gear = document.getElementById('settings-btn');
+  if (th && acts) acts.insertBefore(th, gear && gear.parentNode === acts ? gear : null);
+  const tt = document.createElement('button'); tt.id = 'totop'; tt.type = 'button'; tt.setAttribute('aria-label', 'Back to top'); tt.textContent = '\u2191';
+  tt.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+  document.body.appendChild(tt);
+  window.addEventListener('scroll', () => tt.classList.toggle('on', window.scrollY > 500), {passive: true});
+})();
 </script>
 </body>
 </html>

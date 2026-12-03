@@ -1,12 +1,14 @@
-POLYTECHNIC STUDY HUB 2026.14: UPDATE STEPS
+POLYTECHNIC STUDY HUB 2026.15: UPDATE STEPS
 
 WHAT IS NEW
-- Python exam notes, rewritten for the 60-mark paper. Four chapters, one for each module, each worth 15 marks.
-- Each chapter has the exam map (2 marks Part A, 6 marks Part B, 7 marks Part C), the standard syntax boxes, flowcharts drawn in text, tables, worked examples with their outputs, and model answers.
-- Code boxes keep their line breaks. On a phone, long lines scroll sideways.
-- Python questions are unchanged: 160 questions in four modules.
-- Settings shows the version: 2026.14.
+- Content protection (a deterrent). A faint watermark with your name shows across each screen. The screen blurs when you leave the app or switch away from it, which also hides the preview in the Recent apps list. Printing shows a blank page. On a computer, the Print Screen key blurs the screen for a moment. Copying, right-click and drag are limited on notes and questions. Search still works. Settings has a switch to turn this on or off.
+- It cannot stop someone photographing the screen with a camera, and it cannot stop screenshots on a phone. It makes casual copying harder and shows who a copy came from.
+- The dark-mode button moved into the top bar, beside the settings icon. It no longer covers the content.
+- Back to top: on a long page, a round button appears at the bottom left.
+- Press / on a computer to jump to the search box.
+- Keyboard users now see a clear outline on the button or link in focus.
 - Your saved files and scores stay as they are.
+- Settings shows the version: 2026.15.
 
 UPDATE YOUR GITHUB REPOSITORY
 1. Open your repository on GitHub.
@@ -18,10 +20,10 @@ UPDATE YOUR GITHUB REPOSITORY
 IF YOU DO NOT SEE THE CHANGE
 - Wait 5 to 10 minutes and reload. GitHub Pages can take a little time to update.
 - Check the file name. It must be index.html, not "index (1).html".
-- Open Settings and look at the version at the bottom. It should say 2026.14.
+- Open Settings and look at the version at the bottom. It should say 2026.15.
 
-THE EXAM NOTES AS ONE FILE
-Python_Exam_Notes_60_Marks.md contains the full notes in one place, for printing or revision.
+YOUR NAME ON THE WATERMARK
+Set your name in Settings under "Your name". The watermark uses it. If the name is empty, the watermark shows Polytechnic Study Hub.
 
 IMPORTANT
-Do not upload copyrighted textbooks or question papers to the repository. A public GitHub Pages site lets anyone download its files.
+Do not upload copyrighted textbooks or question papers to the repository. A public GitHub Pages site lets anyone download its files, and a determined person can always read the content from the page.
